@@ -6,8 +6,7 @@ Houses valid attributes for a particular campaign. Players will be able to vote 
 
 ```javascript
 {
-  _id: 'document_id',
-  campaign_id: 'campaign-guid',
+  _id: 'campaign-guid', // since there's a one to one between campaigns and attributes, they will share keys
   created_date: ISODate(),
   refresh_date: ISODate(),
   valid_attributes: [
