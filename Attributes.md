@@ -1,0 +1,7 @@
+## Definition
+
+Attributes is a tool for tracking real life stats amongst a group of players. A campaign is started with N number of players. If an event happens the merits a player's attributes be decremented or incremented, any player is allowed to submit a request for stats to be updated. If a majority of the players votes to update stats, request goes through.
+
+### Data Structures
+
+### API Specs
