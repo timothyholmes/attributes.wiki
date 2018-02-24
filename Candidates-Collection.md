@@ -4,6 +4,8 @@ Holds requests for stat updates.
 
 ## Example Document
 
+For campaign updates:
+
 ```javascript
 {
   _id: 'candidate-guid',
