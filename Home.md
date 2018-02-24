@@ -13,3 +13,5 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
 
 - Campaign
   - [Create New Campaign](https://github.com/timothyholmes/attributes/wiki/PUT--v1-campaign-)
+- Player
+  - [Create New Player](https://github.com/timothyholmes/attributes/wiki/Create-New-Player)
