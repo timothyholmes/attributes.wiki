@@ -35,9 +35,6 @@ Holds player meta information
         }
       }
     ]
-  },
-  campaigns: [
-    'campaign-guid'
-  ]
+  }
 }
 ```
