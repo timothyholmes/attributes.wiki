@@ -12,7 +12,6 @@ Holds player meta information
     campaign-guid: [
       {
         date: ISODate(),
-        campaign_id: 'campaign-guid',
         reason: 'Read a book',
         change: {
           wisdom: 2
@@ -20,7 +19,6 @@ Holds player meta information
       },
       {
         date: ISODate(),
-        campaign_id: 'campaign-guid',
         reason: 'Got a date',
         change: {
           speech: 2
@@ -28,7 +26,6 @@ Holds player meta information
       },
       {
         date: ISODate(),
-        campaign_id: 'campaign-guid',
         reason: 'Slept all day',
         change: {
           strength: -1
