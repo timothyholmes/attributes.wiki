@@ -10,4 +10,6 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
 
 [Campaign Collection](https://github.com/timothyholmes/attributes/wiki/Campaign-Collection)
 
+[Attributes Collection](https://github.com/timothyholmes/attributes/wiki/Attributes-Collection)
+
 ## API Specs
