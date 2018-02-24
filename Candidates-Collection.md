@@ -6,7 +6,9 @@ Holds requests for stat updates.
 
 ```javascript
 {
+  _id: 'candidate-guid',
   campaign_id: 'campaign-guid',
+  date: ISODate(),
   // value houses the stats to be updated.
   // The objects in the array will have a single
   // key, the guid of the player to be updated. 
