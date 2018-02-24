@@ -1,0 +1,30 @@
+## Purpose
+
+Houses Campaign Information
+
+## Example Document
+
+```javascript
+{
+  _id: 'campaign-guid',
+  name: 'Campaign Name',
+  players: [
+    {
+      player_id: 'player-one-guid',
+      stats: {
+        wisdom: 3,
+        strength: 2,
+        speech: 7
+      }
+    },
+    {
+      player_id: 'player-two-guid',
+      stats: {
+        wisdom: 2,
+        strength: 6,
+        speech: 4
+      }
+    }
+  ]
+}
+```
