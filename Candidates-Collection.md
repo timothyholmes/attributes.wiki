@@ -1,6 +1,6 @@
 ## Purpose
 
-Holds requests for stat updates.
+Requests for stat updates. Updates will not be written into the campaign collection until enough votes have been gathered.
 
 ## Example Document
 
