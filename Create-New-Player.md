@@ -1,3 +1,5 @@
+### Route: PUT /v1/player/
+
 ### Processing Steps
 
 Initializes player profile, adds player to campaign(s) with given values.
