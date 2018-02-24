@@ -1,3 +1,5 @@
+### Route: PUT /v1/campaign/
+
 ### Processing Steps
 
 Initialize campaign document with default values. Return created guid.
