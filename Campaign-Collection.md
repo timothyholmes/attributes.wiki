@@ -1,6 +1,6 @@
 ## Purpose
 
-Houses Campaign Information
+Houses Campaign Information, stats information for players.
 
 ## Example Document
 
@@ -8,6 +8,8 @@ Houses Campaign Information
 {
   _id: 'campaign-guid',
   name: 'Campaign Name',
+  created_date: ISODate(),
+  refresh_date: ISODate(),
   players: [
     {
       player_id: 'player-one-guid',
