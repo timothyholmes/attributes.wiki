@@ -5,6 +5,7 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
 ### Data Structures
 
 [Candidates Collection](https://github.com/timothyholmes/attributes/wiki/Candidates-Collection)
+
 [Player Collection](https://github.com/timothyholmes/attributes/wiki/Player-Collection)
 
 ### API Specs
