@@ -4,12 +4,12 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
 
 ## Data Structures
 
-[Candidates Collection](https://github.com/timothyholmes/attributes/wiki/Candidates-Collection)
-
-[Player Collection](https://github.com/timothyholmes/attributes/wiki/Player-Collection)
-
-[Campaign Collection](https://github.com/timothyholmes/attributes/wiki/Campaign-Collection)
-
-[Attributes Collection](https://github.com/timothyholmes/attributes/wiki/Attributes-Collection)
+- [Candidates Collection](https://github.com/timothyholmes/attributes/wiki/Candidates-Collection)
+- [Player Collection](https://github.com/timothyholmes/attributes/wiki/Player-Collection)
+- [Campaign Collection](https://github.com/timothyholmes/attributes/wiki/Campaign-Collection)
+- [Attributes Collection](https://github.com/timothyholmes/attributes/wiki/Attributes-Collection)
 
 ## API Specs
+
+- Campaign
+  - [Create New Campaign](https://github.com/timothyholmes/attributes/wiki/PUT--v1-campaign-)
