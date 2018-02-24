@@ -1,0 +1,36 @@
+## Purpose
+
+Holds requests for stat updates.
+
+## Example Document
+
+```javascript
+{
+  campaign_id: 'campaign-guid',
+  // value houses the stats to be updated.
+  // The objects in the array will have a single
+  // key, the guid of the player to be updated. 
+  // The object on the single key will be the values
+  // to be added to the current player's stats
+  value: [
+    {
+      'player-one-guid': {
+        strength: 2
+      },
+      'player-two-guid': {
+        strength: -2
+      }
+    }
+  ],
+  reason: 'Player One bested Player Two in 1 on 1 basketball',
+  approve: [
+    'player-one-guid',
+    'player-three-guid',
+    'player-four-guid'
+  ],
+  decline: [
+    'player-two-guid'
+  ],
+  approved: true
+}
+```
