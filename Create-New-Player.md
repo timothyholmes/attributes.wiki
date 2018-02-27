@@ -2,7 +2,11 @@
 
 ### Processing Steps
 
-Initializes player profile, adds player to campaign(s) with given values.
+1. Generate web token based on hashed password
+2. Ensure email is not already in use
+3. Generate guid for player
+4. Write player
+5. Return guid
 
 ### Input
 
@@ -11,15 +15,8 @@ payload:
 ```javascript
 {
   name: 'Big T', // required
-  campaigns: [
-    {
-      'campaign-guid': {
-        wisdom: 2,
-        strength: 2,
-        speech: 6
-      } // combined attribute values must be below initial limit of 10
-    }
-  ] // required
+  email: 'bold@tone.com', // required
+  password: 'xxxxxxxx' // required - login strategy to be determined
 }
 ```
 
