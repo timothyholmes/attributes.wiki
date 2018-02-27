@@ -7,7 +7,9 @@ Holds player meta information
 ```javascript
 {
   _id: 'player-one-guid',
-  display_name: 'Big T',
+  name: 'Big T',
+  email: 'bold@tone.com',
+  token: 'xxxxxxxxx', // web token generated from hashed password and secret
   history: {
     campaign-guid: [
       {
