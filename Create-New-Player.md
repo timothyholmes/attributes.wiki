@@ -16,7 +16,7 @@ payload:
 {
   name: 'Big T', // required
   email: 'bold@tone.com', // required
-  password: 'xxxxxxxx' // required - login strategy to be determined
+  password: 'xxxxxxxx' // required - post hash
 }
 ```
 
