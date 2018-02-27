@@ -10,6 +10,11 @@ Houses Campaign Information, stats information for players.
   name: 'Campaign Name',
   created_date: ISODate(),
   refresh_date: ISODate(),
+  valid_attributes: [
+    'strength',
+    'wisdom',
+    'speech'
+  ],
   players: [
     {
       player_id: 'player-one-guid',
