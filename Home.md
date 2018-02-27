@@ -9,6 +9,22 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
 - [Campaign Collection](https://github.com/timothyholmes/attributes/wiki/Campaign-Collection)
 - [Attributes Collection](https://github.com/timothyholmes/attributes/wiki/Attributes-Collection)
 
+## To - Do
+
+- Spec Writing
+  - Campaign
+    - Get Campaign
+    - Add Player
+    - Update Stats
+    - End Player
+    - Delete Campaign
+    - Finish Campaign
+  - Player
+    - Get Player
+    - Update Name
+    - Add to History
+    - Delete Player
+
 ## API Specs
 
 - Campaign
