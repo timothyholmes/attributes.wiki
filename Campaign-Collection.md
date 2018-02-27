@@ -18,6 +18,7 @@ Houses Campaign Information, stats information for players.
   players: [
     {
       player_id: 'player-one-guid',
+      active: true,
       stats: {
         wisdom: 3,
         strength: 2,
@@ -26,6 +27,7 @@ Houses Campaign Information, stats information for players.
     },
     {
       player_id: 'player-two-guid',
+      active: false,
       stats: {
         wisdom: 2,
         strength: 6,
