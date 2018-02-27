@@ -2,11 +2,11 @@
 
 ### Process
 
-1.) Confirm player is not already in the campaign
-2.) Validate attributes against valid_attributes on campaign doc
-3.) Validate cumulative attribute total is less than new player cap; 20
-4.) Add player to campaign document
-5.) Add initialization to player's history document
+1. Confirm player is not already in the campaign
+2. Validate attributes against valid_attributes on campaign doc
+3. Validate cumulative attribute total is less than new player cap; 20
+4. Add player to campaign document
+5. Add initialization to player's history document
 
 ### Input
 
