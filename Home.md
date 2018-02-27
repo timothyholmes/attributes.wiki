@@ -15,7 +15,7 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
     - Get Campaign
     - ~~Add Player~~
     - ~~Update Player Stats~~
-    - End Player
+    - ~~Deactivate Player~~
     - Delete Campaign
     - Finish Campaign
     - Add Attribute
@@ -31,5 +31,6 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
   - [Create New Campaign](https://github.com/timothyholmes/attributes/wiki/Create-New-Campaign)
   - [Add Player](https://github.com/timothyholmes/attributes/wiki/Add-Player)
   - [Update Player Stats](https://github.com/timothyholmes/attributes/wiki/Update-Player-Stats)
+  - [Deactivate Player](https://github.com/timothyholmes/attributes/wiki/Deactivate-Player)
 - Player
   - [Create New Player](https://github.com/timothyholmes/attributes/wiki/Create-New-Player)
