@@ -8,6 +8,7 @@ Houses Campaign Information, stats information for players.
 {
   _id: 'campaign-guid',
   name: 'Campaign Name',
+  completed: false,
   created_date: ISODate(),
   refresh_date: ISODate(),
   valid_attributes: [
