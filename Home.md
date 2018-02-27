@@ -24,6 +24,7 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
     - Update Name
     - Add to History
     - Delete Player
+- Authentication Discovery
 
 ## API Specs
 
