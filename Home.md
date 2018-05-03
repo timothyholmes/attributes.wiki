@@ -23,7 +23,7 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
     - ~~Get Player~~
     - ~~Update Name~~
     - ~~Add to History~~
-    - Delete Player
+    - ~~Delete Player~~
 - Authentication Discovery
 
 ## API Specs
