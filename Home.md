@@ -20,9 +20,9 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
     - ~~Complete Campaign~~
     - Add Attribute
   - Player
-    - Get Player
+    - ~~Get Player~~
     - Update Name
-    - Add to History
+    - ~~Add to History~~
     - Delete Player
 - Authentication Discovery
 
@@ -38,3 +38,4 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
 - Player
   - [Create New Player](https://github.com/timothyholmes/attributes/wiki/Create-New-Player)
   - [Get Player](https://github.com/timothyholmes/attributes/wiki/Get-Player)
+  - [Add to History](https://github.com/timothyholmes/attributes/wiki/Add-to-History)
