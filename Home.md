@@ -21,7 +21,7 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
     - Add Attribute
   - Player
     - ~~Get Player~~
-    - Update Name
+    - ~~Update Name~~
     - ~~Add to History~~
     - Delete Player
 - Authentication Discovery
@@ -39,3 +39,4 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
   - [Create New Player](https://github.com/timothyholmes/attributes/wiki/Create-New-Player)
   - [Get Player](https://github.com/timothyholmes/attributes/wiki/Get-Player)
   - [Add to History](https://github.com/timothyholmes/attributes/wiki/Add-to-History)
+  - [Update Name](https://github.com/timothyholmes/attributes/wiki/Update-Name)
