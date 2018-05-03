@@ -40,3 +40,4 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
   - [Get Player](https://github.com/timothyholmes/attributes/wiki/Get-Player)
   - [Add to History](https://github.com/timothyholmes/attributes/wiki/Add-to-History)
   - [Update Name](https://github.com/timothyholmes/attributes/wiki/Update-Name)
+  - [Delete Player](https://github.com/timothyholmes/attributes/wiki/Delete-Player)
