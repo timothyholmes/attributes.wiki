@@ -27,7 +27,7 @@ Attributes is a tool for tracking real life stats amongst a group of players. A 
   - Candidates
     - Get candidates for campaign
     - Add new candidate
-    - Accept candidate
+    - Approve candidate
     - Decline candidate
 - Authentication Discovery
 
